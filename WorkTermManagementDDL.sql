@@ -24,6 +24,7 @@ CREATE TABLE position (
   Location VARCHAR(100) NOT NULL,
   Job_Title VARCHAR(100) NOT NULL,
   co_op_coordinator_id INT REFERENCES co_op_coordinator(co_op_coordinator_id)
+  is_filled BOOLEAN NOT NULL DEFAULT FALSE,
 );
 
 CREATE TABLE student (
