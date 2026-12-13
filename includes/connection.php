@@ -6,6 +6,10 @@ $database = "workterm_management";
 $username = "root";
 $password = getenv("WORKTERM_DB_PASSWORD");
 
+if ($password === false) {
+    $password = "";
+}
+
 try {
     $pdo = new PDO(
         "mysql:host=$host;dbname=$database;charset=utf8mb4",
