@@ -7,7 +7,7 @@ if (!isset($_SESSION["user_id"]) || $_SESSION["role"] !== "coordinator") {
     exit;
 }
 
-require_once "connection.php";
+require_once __DIR__ . "/../includes/connection.php";
 
 $message = $_SESSION["message"] ?? "";
 unset($_SESSION["message"]);
@@ -183,8 +183,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         }
 
         $_SESSION["message"] = $message;
-        header("Location: coordinator.php");
-        exit;
+    header("Location: ../databaselogin.php");        exit;
 
     } catch (Exception $e) {
         if ($pdo->inTransaction()) {
@@ -294,8 +293,7 @@ $positionReport = query("
 <head>
     <meta charset="UTF-8">
     <title>Coordinator Dashboard</title>
-    <link rel="stylesheet" href="databaselogin.css">
-
+    <link rel="stylesheet" href="../css/databaselogin.css">
     <style>
         body { display: block; padding: 30px; }
         .dashboard { max-width: 1100px; margin: auto;
@@ -315,8 +313,7 @@ $positionReport = query("
 
     <h1>Coordinator Dashboard</h1>
     <p>Welcome, <?= h($_SESSION["username"]) ?></p>
-    <a href="dashboard.php">Back to Dashboard</a>
-
+    <a href="../dashboard.php">Back to Dashboard</a>
     <p><?= h($message) ?></p>
 
     <h2>Manage Positions</h2>

@@ -30,8 +30,7 @@ $role = $_SESSION["role"];
     <meta charset="UTF-8">
     <title>Dashboard</title>
 
-    <link rel="stylesheet" href="databaselogin.css">
-</head>
+<link rel="stylesheet" href="css/databaselogin.css"></head>
 
 <body>
 
@@ -46,8 +45,8 @@ $role = $_SESSION["role"];
 
         <?php if ($role === "student"): ?>
 
-    <form action="student.php" method="get">
-        <button type="submit">
+<form action="student/student.php" method="get">
+            <button type="submit">
             Student Services
         </button>
     </form>
@@ -57,7 +56,7 @@ $role = $_SESSION["role"];
 
 <?php if ($role === "employer"): ?>
 
-    <form action="employer.php" method="get">
+<form action="employer/employer.php" method="get">
         <button type="submit">Employer Services</button>
     </form>
     <br>
@@ -66,8 +65,8 @@ $role = $_SESSION["role"];
 
 <?php if ($role === "coordinator"): ?>
 
-    <form action="coordinator.php" method="get">
-        <button type="submit">Coordinator Services</button>
+<form action="coordinator/coordinator.php" method="get">
+      <button type="submit">Coordinator Services</button>
     </form>
     <br>
 

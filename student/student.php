@@ -3,14 +3,13 @@
 
 session_start();
 
-require_once "connection.php";
+require_once __DIR__ . "/../includes/connection.php";
 
 // Only allow students to access this page.
 if (!isset($_SESSION["user_id"])
     || $_SESSION["role"] !== "student") {
 
-    header("Location: databaselogin.php");
-    exit;
+header("Location: ../databaselogin.php");    exit;
 }
 
 $studentId = $_SESSION["student_id"];
@@ -61,8 +60,7 @@ function h($value) {
     <meta charset="UTF-8">
     <title>Student Dashboard</title>
 
-    <link rel="stylesheet" href="databaselogin.css">
-
+<link rel="stylesheet" href="../css/databaselogin.css">
     <style>
         body {
             display: block;
@@ -114,8 +112,7 @@ function h($value) {
 
     <p>Welcome, <?= h($_SESSION["username"]) ?></p>
 
-    <a href="dashboard.php">Back to Dashboard</a>
-
+<a href="../dashboard.php">Back to Dashboard</a>
     <h2>Available Positions</h2>
 
     <form method="get">

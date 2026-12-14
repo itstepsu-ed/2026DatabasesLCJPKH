@@ -5,7 +5,7 @@ if (PHP_SAPI !== 'cli') {
     exit("Run this script from the terminal.");
 }
 
-require_once "connection.php";
+require_once __DIR__ . "/includes/connection.php";
 
 // Create the users table.
 $pdo->exec("

@@ -32,7 +32,7 @@ try {
     echo "Database created or selected.\n";
 
     function runSQLFile($pdo, $filename) {
-        $sql = file_get_contents(__DIR__ . "/" . $filename);
+        $sql = file_get_contents(__DIR__ . "/sql/" . $filename);
 
         if ($sql === false) {
             throw new RuntimeException("Cannot read " . $filename);

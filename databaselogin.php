@@ -2,8 +2,7 @@
  
 session_start();
 
-require_once "connection.php";
-
+require_once __DIR__ . "/includes/connection.php";
 $message = "";
  
 
@@ -50,8 +49,7 @@ It is meant to look super simple.
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
-    <link rel="stylesheet" href="databaselogin.css">
-</head>
+<link rel="stylesheet" href="css/databaselogin.css"></head>
 <body>
  
     <form class="login-box" method="post" action="">

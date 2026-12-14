@@ -1,11 +1,11 @@
 
 <?php
 session_start();
-require_once "connection.php";
+require_once __DIR__ . "/../includes/connection.php";
 
 // Restrict access to employers.
 if (!isset($_SESSION["user_id"]) || $_SESSION["role"] !== "employer") {
-    header("Location: databaselogin.php");
+header("Location: ../databaselogin.php");
     exit;
 }
 
@@ -161,8 +161,7 @@ $placements = query("
 <head>
     <meta charset="UTF-8">
     <title>Employer Dashboard</title>
-    <link rel="stylesheet" href="databaselogin.css">
-
+<link rel="stylesheet" href="../css/databaselogin.css">
     <style>
         body { display: block; padding: 30px; }
         .dashboard { max-width: 1100px; margin: auto; background: white;
@@ -182,8 +181,7 @@ $placements = query("
 
     <h1>Employer Dashboard</h1>
     <p>Welcome, <?= h($company["company_name"]) ?></p>
-    <a href="dashboard.php">Back to Dashboard</a>
-
+<a href="../dashboard.php">Back to Dashboard</a>
     <p><?= h($message) ?></p>
 
     <h2>Company Profile</h2>

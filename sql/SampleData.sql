@@ -20,7 +20,7 @@ INSERT INTO positions VALUES
 (3, 55000, 'St. John''s', 'Software Developer', 2, FALSE, 'Approved'),
 (4, 42000, 'Mount Pearl', 'IT Support', 2, FALSE, 'Pending'),
 (5, 48000, 'Halifax', 'Database Analyst', 1, FALSE, 'Pending'),
-(6, 40000, 'Paradise', 'Network Technician', 2, FALSE, 'Rejected');
+(6, 40000, 'Paradise', 'Network Technician', 2, FALSE, 'Rejected'),
 (7, 52000, 'Halifax', 'Systems Analyst', 1, FALSE, 'Approved');
 
 INSERT INTO offer VALUES
@@ -29,7 +29,7 @@ INSERT INTO offer VALUES
 (3, 3),
 (4, 2),
 (5, 1),
-(6, 3);
+(6, 3),
 (7, 1);
 
 INSERT INTO workterm VALUES
